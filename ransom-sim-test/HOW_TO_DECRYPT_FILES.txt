@@ -1,0 +1,11 @@
+SIMULATED RANSOM NOTE (TEST ONLY)
+
+This file, HOW_TO_DECRYPT_FILES.txt, was generated for SAFE TESTING PURPOSES ONLY.
+No real ransomware is involved; no files were encrypted or modified.
+
+Typical note text might say:
+
+All your files have been encrypted.
+To recover your files, follow the instructions below.
+
+IMPORTANT: This is a simulation for detection/response testing.
